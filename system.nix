@@ -220,15 +220,10 @@ in {
         # starting before it would make the first fetch of a freshly booted node
         # fail on a socket that does not exist yet.
         ++ [ "metallic-flock-ssh-agent.service" ]
-        ++ lib.optional (cfg.mode == "controller") pgUnit;
-      # No k3s.service here, in any mode (#1273). metallic-flock starts k3s
-      # itself (k3s's wantedBy is empty), so the ordering bought nothing.
-      # On a server-role node k3s is Type=notify, and systemd holds any
-      # metallic-flock start job behind a pending k3s start job, so every
-      # crash or self-apply restart waited up to 90s per k3s attempt. That
-      # is the process that recovers k3s and must keep node liveness up
-      # through a k3s outage. The role is not the runtime mode, so an agent
-      # on a server-role node had the same stall.
+        ++ lib.optional (cfg.mode == "controller") pgUnit
+        # Live installers ("agent iso" / "controller iso") run no k3s, so they
+        # must not order after a k3s.service that will never start.
+        ++ lib.optional (!(lib.hasSuffix " iso" cfg.mode)) "k3s.service";
       requires = lib.optional (cfg.mode == "controller") pgUnit;
       # wants, not requires: if the agent dies for good, metallic-flock should keep
       # heartbeating and serving rather than be stopped with it. Git breaks, which
