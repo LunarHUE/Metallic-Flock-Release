@@ -467,7 +467,7 @@ in {
         # no timeout of its own, so a blackholed TCP db host can take longer);
         # then
         # db.Migrate runs under migrationTimeout, 10 min, which already holds
-        # the 5 min stale-lock wait; then git-init, repo-access-guard,
+        # any wait for another controller's migration lock; then git-init, repo-access-guard,
         # hardware-config, the nixos snapshot and finalize steps, CA init and
         # the listeners, which take seconds. 10 + 2 + the rest is about 13 min,
         # so 20 min leaves headroom. The agent's pre-READY steps are shorter
