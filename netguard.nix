@@ -5,8 +5,8 @@
 # it), which is the layout modules/vmnet.nix reads from
 # flock.vms.networks.netguardPackage. The hash is the NAR hash of that tree.
 let
-  version = "0.0.3113";
-  url = "https://github.com/lunarhue/metallic-flock-release/releases/download/v0.0.3113/netguard-linux-amd64.nar";
+  version = "0.0.3112-pr.3081.5048";
+  url = "https://github.com/lunarhue/metallic-flock-release/releases/download/v0.0.3112-pr.3081.5048/netguard-linux-amd64.nar";
 in
 derivation {
   name = "netguard-${version}";
