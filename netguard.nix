@@ -1,0 +1,25 @@
+# The netguard release package, built the same way as the metallic-flock one
+# (apps/metallic-flock/release-package.nix.tmpl): Nix's built-in fetcher
+# downloads the release's netguard NAR and unpacks it. The NAR holds
+# bin/netguard, bin/netguard-gate and bin/netguard-gateway (release.yml packs
+# it), which is the layout modules/vmnet.nix reads from
+# flock.vms.networks.netguardPackage. The hash is the NAR hash of that tree.
+let
+  version = "0.0.3086";
+  url = "https://github.com/lunarhue/metallic-flock-release/releases/download/v0.0.3086/netguard-linux-amd64.nar";
+in
+derivation {
+  name = "netguard-${version}";
+  pname = "netguard";
+  inherit version url;
+  urls = [ url ];
+  system = "builtin";
+  builder = "builtin:fetchurl";
+  unpack = true;
+  executable = false;
+  outputHashMode = "recursive";
+  outputHashAlgo = "sha256";
+  outputHash = "sha256-2cCBPzsuDPyWl3ITfstcXZp/1T56CEXnXaRJJfYcRug=";
+  preferLocalBuild = true;
+  impureEnvVars = [ "http_proxy" "https_proxy" "ftp_proxy" "all_proxy" "no_proxy" ];
+}

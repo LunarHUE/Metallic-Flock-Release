@@ -24,8 +24,12 @@
       system = "x86_64-linux";
     in
     {
+      # Every package system.nix reads from `self` must be here. platformNodes
+      # evaluates nodes against exactly these names (#2995).
       packages.${system} = {
         metallic-flock = import ./package.nix;
+        # The lab-network binaries (flock.vms.networks), its own NAR.
+        netguard = import ./netguard.nix;
         default = self.packages.${system}.metallic-flock;
       };
       nixosModules = {
