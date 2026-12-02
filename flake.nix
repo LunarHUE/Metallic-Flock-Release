@@ -30,6 +30,11 @@
         metallic-flock = import ./package.nix;
         # The lab-network binaries (flock.vms.networks), its own NAR.
         netguard = import ./netguard.nix;
+        # The controller's web app and docs site, each its own NAR (#3144).
+        # The names match this monorepo's packages.web and
+        # packages.docs-controller.
+        web = import ./web.nix;
+        docs-controller = import ./docs.nix;
         default = self.packages.${system}.metallic-flock;
       };
       nixosModules = {
