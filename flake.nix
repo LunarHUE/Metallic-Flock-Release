@@ -35,6 +35,10 @@
         # packages.docs-controller.
         web = import ./web.nix;
         docs-controller = import ./docs.nix;
+        # The cluster flake template with the option schema and platform
+        # target beside it, its own NAR (#3159). The name matches this
+        # monorepo's packages.flake-template.
+        flake-template = import ./flake-template.nix;
         default = self.packages.${system}.metallic-flock;
       };
       nixosModules = {
