@@ -30,15 +30,6 @@
         metallic-flock = import ./package.nix;
         # The lab-network binaries (flock.vms.networks), its own NAR.
         netguard = import ./netguard.nix;
-        # The controller's web app and docs site, each its own NAR (#3144).
-        # The names match this monorepo's packages.web and
-        # packages.docs-controller.
-        web = import ./web.nix;
-        docs-controller = import ./docs.nix;
-        # The cluster flake template with the option schema and platform
-        # target beside it, its own NAR (#3159). The name matches this
-        # monorepo's packages.flake-template.
-        flake-template = import ./flake-template.nix;
         default = self.packages.${system}.metallic-flock;
       };
       nixosModules = {
