@@ -47,6 +47,17 @@ in {
       description = "The Compute Flock package to use.";
     };
 
+    # The externalized flake-template bundle (#3159). The shipped binary no
+    # longer embeds flake-template/, flock-options-schema.json or
+    # platform-target.json: this derivation is their on-disk home, mounted
+    # read-only at /etc/metallic/flake-template below, and the agent opens
+    # that directory at startup through nix.Load.
+    flakeTemplatePackage = mkOption {
+      type = types.package;
+      default = self.packages.${pkgs.stdenv.hostPlatform.system}.flake-template;
+      description = "The flake-template bundle package (flake-template/, flock-options-schema.json, platform-target.json, bundle-manifest.json).";
+    };
+
     mode = mkOption {
       type = types.str;
       default = "agent";
@@ -104,7 +115,24 @@ in {
   # netguard of this release, for the lab network module. Live installers have
   # no template modules, and a cluster repo may be older than the option. The
   # option's value is read only with flock.vms.networks.enable on.
-  config = lib.mkIf cfg.enable (lib.optionalAttrs (lib.hasAttrByPath [ "flock" "vms" "networks" "netguardPackage" ] options) {
+  config = lib.mkMerge [
+    # #3159: the externalized flake-template bundle must be mounted at
+    # /etc/metallic/flake-template on EVERY node this module imports,
+    # including the controller live ISO where services.metallic-flock.enable
+    # is force-disabled (apps/metallic-image/controller-image.nix). On that
+    # ISO the installer runs as `metallic-flock controller iso` from an
+    # autologin shell (not the systemd unit), and that process still calls
+    # nix.Load at startup; without this mount it would error out on a missing
+    # /etc/metallic/flake-template before it ever reached the disk picker.
+    # The mount is a NixOS environment.etc .source pointing at a store path,
+    # so it costs nothing on a node whose unit is disabled, and it tracks
+    # cfg.flakeTemplatePackage (the option carries a default from this
+    # release's self.packages.<system>.flake-template, overridden per image
+    # where the controller/agent ISO modules need to pin a specific bundle).
+    {
+      environment.etc."metallic/flake-template".source = cfg.flakeTemplatePackage;
+    }
+    (lib.mkIf cfg.enable (lib.optionalAttrs (lib.hasAttrByPath [ "flock" "vms" "networks" "netguardPackage" ] options) {
     flock.vms.networks.netguardPackage = lib.mkDefault self.packages.${pkgs.stdenv.hostPlatform.system}.netguard;
   } // {
     # OpenTofu rides with the binary on controllers only: `metallic-flock sso
@@ -117,6 +145,12 @@ in {
     # controllers need a mirror, a follow-up).
     environment.systemPackages = [ cfg.package ]
       ++ lib.optional (cfg.mode == "controller") tofuPackage;
+
+    # #3159: the externalized flake-template bundle mount lives in the
+    # always-on mkMerge block above, not here — the controller live ISO
+    # force-disables this service and still needs the mount. The reload
+    # trigger on cfg.flakeTemplatePackage further down this block picks up
+    # package bumps on the installed node via the systemd unit.
 
     networking.firewall = {
       # Ports 80 (plaintext) and 443 (HTTPS, 3c-6) are the controller dashboard
@@ -517,7 +551,12 @@ in {
       # inherits the OLD environ, so METALLIC_FLOCK_PROFILE and
       # METALLIC_UPDATE_CHANNEL would silently go stale and break the
       # source=env invariant. Env changes must restart.
-      reloadTriggers = lib.optional (!(lib.hasSuffix " iso" cfg.mode)) cfg.package;
+      # cfg.flakeTemplatePackage reloads the unit only for controllers: agents
+      # never read /etc/metallic/flake-template, so a template-only bump has
+      # no effect on them, and listing it would HUP every agent on every
+      # template bump (noise + brief downtime for no behavior change).
+      reloadTriggers = lib.optionals (!(lib.hasSuffix " iso" cfg.mode))
+        ([ cfg.package ] ++ lib.optional (cfg.mode == "controller") cfg.flakeTemplatePackage);
 
       # Turns the restart case from stop → activate → start into a single
       # systemctl restart, removing the activation-window gap. This is the
@@ -567,5 +606,6 @@ in {
         exit $rc
       '';
     };
-  });
+  }))
+  ];
 }
