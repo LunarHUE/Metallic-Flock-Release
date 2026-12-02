@@ -5,8 +5,8 @@
 # recursive hash mode, so the hash is the NAR hash of that tree, not the sha256
 # of the raw binary asset.
 let
-  version = "0.0.3129";
-  url = "https://github.com/lunarhue/metallic-flock-release/releases/download/v0.0.3129/metallic-flock-linux-amd64.nar";
+  version = "0.0.3131-pr.3128.5146";
+  url = "https://github.com/lunarhue/metallic-flock-release/releases/download/v0.0.3131-pr.3128.5146/metallic-flock-linux-amd64.nar";
 in
 derivation {
   name = "metallic-flock-${version}";
@@ -19,7 +19,7 @@ derivation {
   executable = false;
   outputHashMode = "recursive";
   outputHashAlgo = "sha256";
-  outputHash = "sha256-dQg71x3derPCwdqZuj2Ieor5r1BQXH6F+8dRowaRZ8k=";
+  outputHash = "sha256-sI8u9tmSdsfA4sa+xEWLF0TVBI3Tp73+84s5PAr90OQ=";
   preferLocalBuild = true;
   impureEnvVars = [ "http_proxy" "https_proxy" "ftp_proxy" "all_proxy" "no_proxy" ];
 }
