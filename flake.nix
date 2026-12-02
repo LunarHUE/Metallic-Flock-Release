@@ -41,6 +41,12 @@
         flake-template = import ./flake-template.nix;
         default = self.packages.${system}.metallic-flock;
       };
+      # The exact version, commit and series of this release (#3159), a plain
+      # JSON file release.yml renders beside this one. A path, not a package:
+      # the file has no NAR and no release asset, and reading it needs no
+      # build. The binary stops compiling these values in once system.nix
+      # mounts this file at /etc/metallic/release-info.json.
+      releaseInfo = ./release-info.json;
       nixosModules = {
         metallic-flock = import ./system.nix { inherit self; };
         default = self.nixosModules.metallic-flock;
