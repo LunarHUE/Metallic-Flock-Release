@@ -25,23 +25,23 @@
     in
     {
       # Every package system.nix reads from `self` must be here. platformNodes
-      # evaluates nodes against exactly these names (#2995).
+      # evaluates nodes against exactly these names.
       packages.${system} = {
         metallic-flock = import ./package.nix;
         # The lab-network binaries (flock.vms.networks), its own NAR.
         netguard = import ./netguard.nix;
-        # The controller's web app and docs site, each its own NAR (#3144).
+        # The controller's web app and docs site, each its own NAR.
         # The names match this monorepo's packages.web and
         # packages.docs-controller.
         web = import ./web.nix;
         docs-controller = import ./docs.nix;
         # The cluster flake template with the option schema and platform
-        # target beside it, its own NAR (#3159). The name matches this
+        # target beside it, its own NAR. The name matches this
         # monorepo's packages.flake-template.
         flake-template = import ./flake-template.nix;
         default = self.packages.${system}.metallic-flock;
       };
-      # The exact version, commit and series of this release (#3159), a plain
+      # The exact version, commit and series of this release, a plain
       # JSON file release.yml renders beside this one. A path, not a package:
       # the file has no NAR and no release asset, and reading it needs no
       # build. The binary stops compiling these values in once system.nix
