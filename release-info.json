@@ -1,7 +1,7 @@
 {
   "format": 1,
   "kind": "metallic-flock-release-info",
-  "version": "0.0.3201",
-  "commit": "3fc9542",
+  "version": "0.0.3202-pr.3509.5676",
+  "commit": "d8cba05",
   "series": "0.0"
 }
