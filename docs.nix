@@ -5,8 +5,8 @@
 # Astro site built for the /docs base, with its Pagefind index and no store
 # references. The hash is the NAR hash of that tree.
 let
-  version = "0.0.3288";
-  url = "https://github.com/lunarhue/metallic-flock-release/releases/download/v0.0.3288/metallic-flock-docs.nar";
+  version = "0.0.3288-pr.3675.6243";
+  url = "https://github.com/lunarhue/metallic-flock-release/releases/download/v0.0.3288-pr.3675.6243/metallic-flock-docs.nar";
 in
 derivation {
   name = "metallic-flock-docs-${version}";
