@@ -23,7 +23,7 @@ let
   # no such target, and this module meets clusters on either channel.
   pgUnit = if config.systemd.targets ? postgresql then "postgresql.target" else "postgresql.service";
 
-  # The template's k3s package (modules/k3s.nix); live installers have no
+  # The template's k3s package (modules/k3s); live installers have no
   # template modules. The Go agent finds k3s and its host tools on this PATH.
   k3sPackage = lib.attrByPath [ "flock" "k3s" "package" ] pkgs.k3s config;
 in {
@@ -116,7 +116,7 @@ in {
 
     networking.firewall = {
       # The dashboard's 80 and 443 gate on the runtime mode, not the profile:
-      # adopted solo agents must not open them. 6443 opens in modules/k3s.nix
+      # adopted solo agents must not open them. 6443 opens in modules/k3s
       # on role=server nodes only, since this unit also runs on k3s-less ISOs.
       allowedTCPPorts = [ 10250 9000 22 ]
         ++ lib.optionals (cfg.mode == "controller") [ 80 443 ];
