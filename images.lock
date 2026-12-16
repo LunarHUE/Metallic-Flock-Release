@@ -1,0 +1,586 @@
+{
+  "format": 1,
+  "kind": "metallic-flock-images-lock",
+  "images": [
+    {
+      "domain": "piraeus",
+      "name": "drbd-reactor",
+      "version": "v1.12.0",
+      "digest": "sha256:45d03b2643f888f261a670629856a566962bd61c73f79ea7bf638f8cacae8f4e",
+      "upstream": "quay.io/piraeusdatastore/drbd-reactor@sha256:45d03b2643f888f261a670629856a566962bd61c73f79ea7bf638f8cacae8f4e",
+      "mirror": "ghcr.io/lunarhue/mirror/piraeusdatastore/drbd-reactor@sha256:45d03b2643f888f261a670629856a566962bd61c73f79ea7bf638f8cacae8f4e",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "domain": "piraeus",
+      "name": "drbd-shutdown-guard",
+      "version": "v1.1.2",
+      "digest": "sha256:a4adba73d07f6ba2605d0594676df47ab143e004991caadea3b7b556ead2db6e",
+      "upstream": "quay.io/piraeusdatastore/drbd-shutdown-guard@sha256:a4adba73d07f6ba2605d0594676df47ab143e004991caadea3b7b556ead2db6e",
+      "mirror": "ghcr.io/lunarhue/mirror/piraeusdatastore/drbd-shutdown-guard@sha256:a4adba73d07f6ba2605d0594676df47ab143e004991caadea3b7b556ead2db6e",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "domain": "piraeus",
+      "name": "drbd9-almalinux10",
+      "version": "v9.3.4",
+      "digest": "sha256:01fed885a6acb339e8a03b04bd45f56b38819cd2052b9fccab9cdf2eb18d73de",
+      "upstream": "quay.io/piraeusdatastore/drbd9-almalinux10@sha256:01fed885a6acb339e8a03b04bd45f56b38819cd2052b9fccab9cdf2eb18d73de",
+      "mirror": "ghcr.io/lunarhue/mirror/piraeusdatastore/drbd9-almalinux10@sha256:01fed885a6acb339e8a03b04bd45f56b38819cd2052b9fccab9cdf2eb18d73de",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "GPL-2.0-only"
+    },
+    {
+      "domain": "piraeus",
+      "name": "drbd9-almalinux8",
+      "version": "v9.3.4",
+      "digest": "sha256:7e44f46106dd1e80d19f697a77e1b62fa9e96e11bf65680ed898ef07fb0a48af",
+      "upstream": "quay.io/piraeusdatastore/drbd9-almalinux8@sha256:7e44f46106dd1e80d19f697a77e1b62fa9e96e11bf65680ed898ef07fb0a48af",
+      "mirror": "ghcr.io/lunarhue/mirror/piraeusdatastore/drbd9-almalinux8@sha256:7e44f46106dd1e80d19f697a77e1b62fa9e96e11bf65680ed898ef07fb0a48af",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "GPL-2.0-only"
+    },
+    {
+      "domain": "piraeus",
+      "name": "drbd9-almalinux9",
+      "version": "v9.3.4",
+      "digest": "sha256:c548b204f440e337dddae105c90028ca9845cae5f79d741ea20b637f73224a07",
+      "upstream": "quay.io/piraeusdatastore/drbd9-almalinux9@sha256:c548b204f440e337dddae105c90028ca9845cae5f79d741ea20b637f73224a07",
+      "mirror": "ghcr.io/lunarhue/mirror/piraeusdatastore/drbd9-almalinux9@sha256:c548b204f440e337dddae105c90028ca9845cae5f79d741ea20b637f73224a07",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "GPL-2.0-only"
+    },
+    {
+      "domain": "piraeus",
+      "name": "drbd9-bookworm",
+      "version": "v9.3.4",
+      "digest": "sha256:3ea8e5016829179f4ac12c04d5107c0efc0934ff37527b8f9bb40050b005781e",
+      "upstream": "quay.io/piraeusdatastore/drbd9-bookworm@sha256:3ea8e5016829179f4ac12c04d5107c0efc0934ff37527b8f9bb40050b005781e",
+      "mirror": "ghcr.io/lunarhue/mirror/piraeusdatastore/drbd9-bookworm@sha256:3ea8e5016829179f4ac12c04d5107c0efc0934ff37527b8f9bb40050b005781e",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "GPL-2.0-only"
+    },
+    {
+      "domain": "piraeus",
+      "name": "drbd9-bullseye",
+      "version": "v9.3.4",
+      "digest": "sha256:4aa5011acefce274837910bb476e56de3572115f6d1ed1e728dc4abd5746751d",
+      "upstream": "quay.io/piraeusdatastore/drbd9-bullseye@sha256:4aa5011acefce274837910bb476e56de3572115f6d1ed1e728dc4abd5746751d",
+      "mirror": "ghcr.io/lunarhue/mirror/piraeusdatastore/drbd9-bullseye@sha256:4aa5011acefce274837910bb476e56de3572115f6d1ed1e728dc4abd5746751d",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "GPL-2.0-only"
+    },
+    {
+      "domain": "piraeus",
+      "name": "drbd9-jammy",
+      "version": "v9.3.4",
+      "digest": "sha256:d2f4d5daf4585ab5c2e754235971327f02cc568e42ebab804b7945337bccc16e",
+      "upstream": "quay.io/piraeusdatastore/drbd9-jammy@sha256:d2f4d5daf4585ab5c2e754235971327f02cc568e42ebab804b7945337bccc16e",
+      "mirror": "ghcr.io/lunarhue/mirror/piraeusdatastore/drbd9-jammy@sha256:d2f4d5daf4585ab5c2e754235971327f02cc568e42ebab804b7945337bccc16e",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "GPL-2.0-only"
+    },
+    {
+      "domain": "piraeus",
+      "name": "drbd9-noble",
+      "version": "v9.3.4",
+      "digest": "sha256:ec512bb164be38e0b81e3454bc6a951cdce444bdb62f5ab07612097602d4da60",
+      "upstream": "quay.io/piraeusdatastore/drbd9-noble@sha256:ec512bb164be38e0b81e3454bc6a951cdce444bdb62f5ab07612097602d4da60",
+      "mirror": "ghcr.io/lunarhue/mirror/piraeusdatastore/drbd9-noble@sha256:ec512bb164be38e0b81e3454bc6a951cdce444bdb62f5ab07612097602d4da60",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "GPL-2.0-only"
+    },
+    {
+      "domain": "piraeus",
+      "name": "drbd9-resolute",
+      "version": "v9.3.4",
+      "digest": "sha256:8cfe5658242063c63025d81bf0ecb760c56ca762b004d6a1779a2456679a62c4",
+      "upstream": "quay.io/piraeusdatastore/drbd9-resolute@sha256:8cfe5658242063c63025d81bf0ecb760c56ca762b004d6a1779a2456679a62c4",
+      "mirror": "ghcr.io/lunarhue/mirror/piraeusdatastore/drbd9-resolute@sha256:8cfe5658242063c63025d81bf0ecb760c56ca762b004d6a1779a2456679a62c4",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "GPL-2.0-only"
+    },
+    {
+      "domain": "piraeus",
+      "name": "drbd9-trixie",
+      "version": "v9.3.4",
+      "digest": "sha256:75e82c3da8725af61958a4f789ff9c6d24837bd4c28b0527f95d7dffd962cbf4",
+      "upstream": "quay.io/piraeusdatastore/drbd9-trixie@sha256:75e82c3da8725af61958a4f789ff9c6d24837bd4c28b0527f95d7dffd962cbf4",
+      "mirror": "ghcr.io/lunarhue/mirror/piraeusdatastore/drbd9-trixie@sha256:75e82c3da8725af61958a4f789ff9c6d24837bd4c28b0527f95d7dffd962cbf4",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "GPL-2.0-only"
+    },
+    {
+      "domain": "piraeus",
+      "name": "ktls-utils",
+      "version": "v1.5.0",
+      "digest": "sha256:7c319d1e3d8a493e6c78e545cff55c5c01a6881a5d4e4aed4a9b407ceceacbd0",
+      "upstream": "quay.io/piraeusdatastore/ktls-utils@sha256:7c319d1e3d8a493e6c78e545cff55c5c01a6881a5d4e4aed4a9b407ceceacbd0",
+      "mirror": "ghcr.io/lunarhue/mirror/piraeusdatastore/ktls-utils@sha256:7c319d1e3d8a493e6c78e545cff55c5c01a6881a5d4e4aed4a9b407ceceacbd0",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "GPL-2.0-only"
+    },
+    {
+      "domain": "piraeus",
+      "name": "linstor-affinity-controller",
+      "version": "v1.5.0",
+      "digest": "sha256:27797e5c97d42d7b75af7a45877c6840cdc1be8c6e6d1624dc4a1a46aa79ecbf",
+      "upstream": "quay.io/piraeusdatastore/linstor-affinity-controller@sha256:27797e5c97d42d7b75af7a45877c6840cdc1be8c6e6d1624dc4a1a46aa79ecbf",
+      "mirror": "ghcr.io/lunarhue/mirror/piraeusdatastore/linstor-affinity-controller@sha256:27797e5c97d42d7b75af7a45877c6840cdc1be8c6e6d1624dc4a1a46aa79ecbf",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "domain": "piraeus",
+      "name": "piraeus-csi",
+      "version": "v1.13.2",
+      "digest": "sha256:95be1c68d34501c93c50235e99a6c692be6c03c509754bc11bcd4359049c7b35",
+      "upstream": "quay.io/piraeusdatastore/piraeus-csi@sha256:95be1c68d34501c93c50235e99a6c692be6c03c509754bc11bcd4359049c7b35",
+      "mirror": "ghcr.io/lunarhue/mirror/piraeusdatastore/piraeus-csi@sha256:95be1c68d34501c93c50235e99a6c692be6c03c509754bc11bcd4359049c7b35",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "domain": "piraeus",
+      "name": "piraeus-csi-nfs-server",
+      "version": "v1.13.2",
+      "digest": "sha256:cbd7cd57b487c258b8032ee8f0ef0faeb1e1a349b18a9767d54458e7a0d47887",
+      "upstream": "quay.io/piraeusdatastore/piraeus-csi-nfs-server@sha256:cbd7cd57b487c258b8032ee8f0ef0faeb1e1a349b18a9767d54458e7a0d47887",
+      "mirror": "ghcr.io/lunarhue/mirror/piraeusdatastore/piraeus-csi-nfs-server@sha256:cbd7cd57b487c258b8032ee8f0ef0faeb1e1a349b18a9767d54458e7a0d47887",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "domain": "piraeus",
+      "name": "piraeus-ha-controller",
+      "version": "v1.3.4",
+      "digest": "sha256:ac13aebcbc161792373e181234d9660bbb54ac5425024d5d871992a7eb448b65",
+      "upstream": "quay.io/piraeusdatastore/piraeus-ha-controller@sha256:ac13aebcbc161792373e181234d9660bbb54ac5425024d5d871992a7eb448b65",
+      "mirror": "ghcr.io/lunarhue/mirror/piraeusdatastore/piraeus-ha-controller@sha256:ac13aebcbc161792373e181234d9660bbb54ac5425024d5d871992a7eb448b65",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "domain": "piraeus",
+      "name": "piraeus-operator",
+      "version": "v2.12.1",
+      "digest": "sha256:1ee785f74e247928f36899e8e41b1af552a0ea3b2df5ec5d2adfa3941247535c",
+      "upstream": "quay.io/piraeusdatastore/piraeus-operator@sha256:1ee785f74e247928f36899e8e41b1af552a0ea3b2df5ec5d2adfa3941247535c",
+      "mirror": "ghcr.io/lunarhue/mirror/piraeusdatastore/piraeus-operator@sha256:1ee785f74e247928f36899e8e41b1af552a0ea3b2df5ec5d2adfa3941247535c",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "domain": "piraeus",
+      "name": "piraeus-server",
+      "version": "v1.35.3",
+      "digest": "sha256:3afe7714b5a926cf40174d0336ebb1fb5805279d85fdaa0b5a82276c34560e94",
+      "upstream": "quay.io/piraeusdatastore/piraeus-server@sha256:3afe7714b5a926cf40174d0336ebb1fb5805279d85fdaa0b5a82276c34560e94",
+      "mirror": "ghcr.io/lunarhue/mirror/piraeusdatastore/piraeus-server@sha256:3afe7714b5a926cf40174d0336ebb1fb5805279d85fdaa0b5a82276c34560e94",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "GPL-3.0-only"
+    },
+    {
+      "domain": "stream",
+      "name": "garage",
+      "version": "v2.5.0",
+      "digest": "sha256:677e5b758e4425a325b811c425c026bf35a4bf42f7ddbaa773de3f4fd779a5a5",
+      "upstream": "docker.io/dxflrs/garage@sha256:677e5b758e4425a325b811c425c026bf35a4bf42f7ddbaa773de3f4fd779a5a5",
+      "mirror": "ghcr.io/lunarhue/mirror/dockerhub/dxflrs/garage@sha256:677e5b758e4425a325b811c425c026bf35a4bf42f7ddbaa773de3f4fd779a5a5",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "AGPL-3.0-only"
+    },
+    {
+      "domain": "stream",
+      "name": "moonlight-web-stream",
+      "version": "v3.0.2",
+      "digest": "sha256:773cc954a2eb0129dbb98dece5dfc62e39cc064db5419e3e967f612a74fe4756",
+      "upstream": "docker.io/mrcreativ3001/moonlight-web-stream@sha256:773cc954a2eb0129dbb98dece5dfc62e39cc064db5419e3e967f612a74fe4756",
+      "mirror": "ghcr.io/lunarhue/mirror/dockerhub/mrcreativ3001/moonlight-web-stream@sha256:773cc954a2eb0129dbb98dece5dfc62e39cc064db5419e3e967f612a74fe4756",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "GPL-3.0-or-later",
+      "source": {
+        "repo": "https://github.com/MrCreativ3001/moonlight-web-stream",
+        "commit": "cb3de8864b12b43f7904967e64c24392a7fc44f2",
+        "artifact": "ghcr.io/lunarhue/mirror/dockerhub/mrcreativ3001/moonlight-web-stream-src:v3.0.2-cb3de8864b12"
+      }
+    },
+    {
+      "domain": "vms",
+      "name": "cdi-apiserver",
+      "version": "v1.66.0",
+      "digest": "sha256:b91ab8a39fac74f9035c9ebbe2da6f8499073215180b5fc47c924a5c14e57d37",
+      "upstream": "quay.io/kubevirt/cdi-apiserver@sha256:b91ab8a39fac74f9035c9ebbe2da6f8499073215180b5fc47c924a5c14e57d37",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/cdi-apiserver@sha256:b91ab8a39fac74f9035c9ebbe2da6f8499073215180b5fc47c924a5c14e57d37",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "domain": "vms",
+      "name": "cdi-cloner",
+      "version": "v1.66.0",
+      "digest": "sha256:f827669046899a22e2c22d284b4e2d2be7c4fe84718a79446bb3b5376a01a963",
+      "upstream": "quay.io/kubevirt/cdi-cloner@sha256:f827669046899a22e2c22d284b4e2d2be7c4fe84718a79446bb3b5376a01a963",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/cdi-cloner@sha256:f827669046899a22e2c22d284b4e2d2be7c4fe84718a79446bb3b5376a01a963",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "domain": "vms",
+      "name": "cdi-controller",
+      "version": "v1.66.0",
+      "digest": "sha256:6541d5b148731bd895bf7b3c1702745a91e5d28d7f84d9a24bf12cf9ddf73e97",
+      "upstream": "quay.io/kubevirt/cdi-controller@sha256:6541d5b148731bd895bf7b3c1702745a91e5d28d7f84d9a24bf12cf9ddf73e97",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/cdi-controller@sha256:6541d5b148731bd895bf7b3c1702745a91e5d28d7f84d9a24bf12cf9ddf73e97",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "domain": "vms",
+      "name": "cdi-importer",
+      "version": "v1.66.0",
+      "digest": "sha256:a8bcb878c82012e1a2dd1bbeda473e00a68a2ad2aa510ea86ec45c7bc53e0564",
+      "upstream": "quay.io/kubevirt/cdi-importer@sha256:a8bcb878c82012e1a2dd1bbeda473e00a68a2ad2aa510ea86ec45c7bc53e0564",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/cdi-importer@sha256:a8bcb878c82012e1a2dd1bbeda473e00a68a2ad2aa510ea86ec45c7bc53e0564",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "domain": "vms",
+      "name": "cdi-operator",
+      "version": "v1.66.0",
+      "digest": "sha256:45964f62a027e09463c8dd48a2cbaf063c0afe771edb18e505f4461d0915984c",
+      "upstream": "quay.io/kubevirt/cdi-operator@sha256:45964f62a027e09463c8dd48a2cbaf063c0afe771edb18e505f4461d0915984c",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/cdi-operator@sha256:45964f62a027e09463c8dd48a2cbaf063c0afe771edb18e505f4461d0915984c",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "domain": "vms",
+      "name": "cdi-uploadproxy",
+      "version": "v1.66.0",
+      "digest": "sha256:e7a56580955dee3f35133365630ac45009428101f3de003e227bfdf61d32d9b0",
+      "upstream": "quay.io/kubevirt/cdi-uploadproxy@sha256:e7a56580955dee3f35133365630ac45009428101f3de003e227bfdf61d32d9b0",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/cdi-uploadproxy@sha256:e7a56580955dee3f35133365630ac45009428101f3de003e227bfdf61d32d9b0",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "domain": "vms",
+      "name": "cdi-uploadserver",
+      "version": "v1.66.0",
+      "digest": "sha256:3b425f6f2fa85a24c048f4681ad17a5b3cc083f3674df7b918087d2e0816ac1b",
+      "upstream": "quay.io/kubevirt/cdi-uploadserver@sha256:3b425f6f2fa85a24c048f4681ad17a5b3cc083f3674df7b918087d2e0816ac1b",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/cdi-uploadserver@sha256:3b425f6f2fa85a24c048f4681ad17a5b3cc083f3674df7b918087d2e0816ac1b",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "domain": "vms",
+      "name": "libguestfs-tools",
+      "version": "v1.9.0",
+      "digest": "sha256:0ff18ccee820d776688188df0390461238d0795ced60555016324cc5d7657b7d",
+      "upstream": "quay.io/kubevirt/libguestfs-tools@sha256:0ff18ccee820d776688188df0390461238d0795ced60555016324cc5d7657b7d",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/libguestfs-tools@sha256:0ff18ccee820d776688188df0390461238d0795ced60555016324cc5d7657b7d",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "domain": "vms",
+      "name": "pr-helper",
+      "version": "v1.9.0",
+      "digest": "sha256:4218ea0f78481d27f5876e88c080c867dc49e21761928dc0ee1603f281e6d9e7",
+      "upstream": "quay.io/kubevirt/pr-helper@sha256:4218ea0f78481d27f5876e88c080c867dc49e21761928dc0ee1603f281e6d9e7",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/pr-helper@sha256:4218ea0f78481d27f5876e88c080c867dc49e21761928dc0ee1603f281e6d9e7",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "domain": "vms",
+      "name": "sidecar-shim",
+      "version": "v1.9.0",
+      "digest": "sha256:8eb25c016c09366ea4b2bbd524dfbb4872184a9aea67cc34c60ff78a11cb2661",
+      "upstream": "quay.io/kubevirt/sidecar-shim@sha256:8eb25c016c09366ea4b2bbd524dfbb4872184a9aea67cc34c60ff78a11cb2661",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/sidecar-shim@sha256:8eb25c016c09366ea4b2bbd524dfbb4872184a9aea67cc34c60ff78a11cb2661",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "domain": "vms",
+      "name": "virt-api",
+      "version": "v1.9.0",
+      "digest": "sha256:42341b1d52699f4bb87f3996151bafe2e3fe065e9146cc64a15959ddf7bf2c69",
+      "upstream": "quay.io/kubevirt/virt-api@sha256:42341b1d52699f4bb87f3996151bafe2e3fe065e9146cc64a15959ddf7bf2c69",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virt-api@sha256:42341b1d52699f4bb87f3996151bafe2e3fe065e9146cc64a15959ddf7bf2c69",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "domain": "vms",
+      "name": "virt-controller",
+      "version": "v1.9.0",
+      "digest": "sha256:7c6034ab39b97c0bb2b31bab2aaf576b616a3d6e59777002d63e2f2bf51e73c2",
+      "upstream": "quay.io/kubevirt/virt-controller@sha256:7c6034ab39b97c0bb2b31bab2aaf576b616a3d6e59777002d63e2f2bf51e73c2",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virt-controller@sha256:7c6034ab39b97c0bb2b31bab2aaf576b616a3d6e59777002d63e2f2bf51e73c2",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "domain": "vms",
+      "name": "virt-exportproxy",
+      "version": "v1.9.0",
+      "digest": "sha256:042443b8f58246623e440af59cd34c0627f843b6094c41794d16c98c8d0049ea",
+      "upstream": "quay.io/kubevirt/virt-exportproxy@sha256:042443b8f58246623e440af59cd34c0627f843b6094c41794d16c98c8d0049ea",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virt-exportproxy@sha256:042443b8f58246623e440af59cd34c0627f843b6094c41794d16c98c8d0049ea",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "domain": "vms",
+      "name": "virt-exportserver",
+      "version": "v1.9.0",
+      "digest": "sha256:bf805f79151d689431f3e461ad77355acd04b16fe5bde88b00be772ae1edd06c",
+      "upstream": "quay.io/kubevirt/virt-exportserver@sha256:bf805f79151d689431f3e461ad77355acd04b16fe5bde88b00be772ae1edd06c",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virt-exportserver@sha256:bf805f79151d689431f3e461ad77355acd04b16fe5bde88b00be772ae1edd06c",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "domain": "vms",
+      "name": "virt-handler",
+      "version": "v1.9.0",
+      "digest": "sha256:df9f2069924a28ba76f47e7f4fbd9a0be3aa13cfa004a59e7a708bbff2a90424",
+      "upstream": "quay.io/kubevirt/virt-handler@sha256:df9f2069924a28ba76f47e7f4fbd9a0be3aa13cfa004a59e7a708bbff2a90424",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virt-handler@sha256:df9f2069924a28ba76f47e7f4fbd9a0be3aa13cfa004a59e7a708bbff2a90424",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "domain": "vms",
+      "name": "virt-launcher",
+      "version": "v1.9.0",
+      "digest": "sha256:f23102ca00bf12f7962021adfdfdad63c873b01a03001a6d20d5813950254b9c",
+      "upstream": "quay.io/kubevirt/virt-launcher@sha256:f23102ca00bf12f7962021adfdfdad63c873b01a03001a6d20d5813950254b9c",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virt-launcher@sha256:f23102ca00bf12f7962021adfdfdad63c873b01a03001a6d20d5813950254b9c",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "domain": "vms",
+      "name": "virt-operator",
+      "version": "v1.9.0",
+      "digest": "sha256:d08b5b5ad1c0d694fad13279e44b44b6fad961aa7508acd53b87ce6ef468cbae",
+      "upstream": "quay.io/kubevirt/virt-operator@sha256:d08b5b5ad1c0d694fad13279e44b44b6fad961aa7508acd53b87ce6ef468cbae",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virt-operator@sha256:d08b5b5ad1c0d694fad13279e44b44b6fad961aa7508acd53b87ce6ef468cbae",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "domain": "vms",
+      "name": "virt-synchronization-controller",
+      "version": "v1.9.0",
+      "digest": "sha256:6163d1108317d2abc4fef3213b4a00acfc8e066625d22882671fcb032859e062",
+      "upstream": "quay.io/kubevirt/virt-synchronization-controller@sha256:6163d1108317d2abc4fef3213b4a00acfc8e066625d22882671fcb032859e062",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virt-synchronization-controller@sha256:6163d1108317d2abc4fef3213b4a00acfc8e066625d22882671fcb032859e062",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "domain": "vms",
+      "name": "virt-template-apiserver",
+      "version": "v0.2.2",
+      "digest": "sha256:af326822d8907ce3c96a6458444f5af0f1e3f912215710eae3fa562c92a3470e",
+      "upstream": "quay.io/kubevirt/virt-template-apiserver@sha256:af326822d8907ce3c96a6458444f5af0f1e3f912215710eae3fa562c92a3470e",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virt-template-apiserver@sha256:af326822d8907ce3c96a6458444f5af0f1e3f912215710eae3fa562c92a3470e",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "domain": "vms",
+      "name": "virt-template-controller",
+      "version": "v0.2.2",
+      "digest": "sha256:2cd0770ce24b40d742bd6bac438c55c886352366c90e8165c11b715b7cfd94c7",
+      "upstream": "quay.io/kubevirt/virt-template-controller@sha256:2cd0770ce24b40d742bd6bac438c55c886352366c90e8165c11b715b7cfd94c7",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virt-template-controller@sha256:2cd0770ce24b40d742bd6bac438c55c886352366c90e8165c11b715b7cfd94c7",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "domain": "vms",
+      "name": "virtio-container-disk",
+      "version": "v1.9.0",
+      "digest": "sha256:6b823946eb7493347a93d6daa16b4101a68e16a0ee1766e01ac3adf82e4b5838",
+      "upstream": "quay.io/kubevirt/virtio-container-disk@sha256:6b823946eb7493347a93d6daa16b4101a68e16a0ee1766e01ac3adf82e4b5838",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virtio-container-disk@sha256:6b823946eb7493347a93d6daa16b4101a68e16a0ee1766e01ac3adf82e4b5838",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "license": "Apache-2.0"
+    }
+  ],
+  "known_gaps": [
+    {
+      "component": "nas-csi",
+      "image": "registry.k8s.io/sig-storage/csi-attacher:v4.13.0@sha256:d1a26170efed45491074ca4545c81844eee2b9043fb885ac01fb4aed6f8b72d2"
+    },
+    {
+      "component": "nas-csi",
+      "image": "registry.k8s.io/sig-storage/csi-provisioner:v6.4.0@sha256:6ebe60fd8ed67a7f8a90d34402e9e706b274e53612d6fa5fbb8285728db622e2"
+    },
+    {
+      "component": "nas-csi",
+      "image": "registry.k8s.io/sig-storage/csi-resizer:v2.3.0@sha256:48fb3deb93cd848e3c8998b6368f4322c93bb5ce4a90d1307b6dda0dbefb9a0e"
+    },
+    {
+      "component": "piraeus-csi-sidecars",
+      "image": "registry.k8s.io/sig-storage/csi-attacher:v4.13.0"
+    },
+    {
+      "component": "piraeus-csi-sidecars",
+      "image": "registry.k8s.io/sig-storage/csi-node-driver-registrar:v2.18.0"
+    },
+    {
+      "component": "piraeus-csi-sidecars",
+      "image": "registry.k8s.io/sig-storage/csi-provisioner:v6.4.0"
+    },
+    {
+      "component": "piraeus-csi-sidecars",
+      "image": "registry.k8s.io/sig-storage/csi-resizer:v2.3.0"
+    },
+    {
+      "component": "piraeus-csi-sidecars",
+      "image": "registry.k8s.io/sig-storage/csi-snapshotter:v8.7.0"
+    },
+    {
+      "component": "piraeus-csi-sidecars",
+      "image": "registry.k8s.io/sig-storage/livenessprobe:v2.20.0"
+    },
+    {
+      "component": "vmnet-multus",
+      "image": "ghcr.io/k8snetworkplumbingwg/multus-cni:v4.1.4"
+    }
+  ]
+}
