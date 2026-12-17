@@ -18,10 +18,10 @@
     {
       "domain": "piraeus",
       "name": "drbd-shutdown-guard",
-      "version": "v1.1.2",
-      "digest": "sha256:a4adba73d07f6ba2605d0594676df47ab143e004991caadea3b7b556ead2db6e",
-      "upstream": "quay.io/piraeusdatastore/drbd-shutdown-guard@sha256:a4adba73d07f6ba2605d0594676df47ab143e004991caadea3b7b556ead2db6e",
-      "mirror": "ghcr.io/lunarhue/mirror/piraeusdatastore/drbd-shutdown-guard@sha256:a4adba73d07f6ba2605d0594676df47ab143e004991caadea3b7b556ead2db6e",
+      "version": "v1.1.3",
+      "digest": "sha256:f32562ab7826ba86b042b486e5dfb09370e766c417d679aa0e6fc6fb9e34d596",
+      "upstream": "quay.io/piraeusdatastore/drbd-shutdown-guard@sha256:f32562ab7826ba86b042b486e5dfb09370e766c417d679aa0e6fc6fb9e34d596",
+      "mirror": "ghcr.io/lunarhue/mirror/piraeusdatastore/drbd-shutdown-guard@sha256:f32562ab7826ba86b042b486e5dfb09370e766c417d679aa0e6fc6fb9e34d596",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -62,10 +62,10 @@
     {
       "domain": "piraeus",
       "name": "piraeus-csi",
-      "version": "v1.13.2",
-      "digest": "sha256:95be1c68d34501c93c50235e99a6c692be6c03c509754bc11bcd4359049c7b35",
-      "upstream": "quay.io/piraeusdatastore/piraeus-csi@sha256:95be1c68d34501c93c50235e99a6c692be6c03c509754bc11bcd4359049c7b35",
-      "mirror": "ghcr.io/lunarhue/mirror/piraeusdatastore/piraeus-csi@sha256:95be1c68d34501c93c50235e99a6c692be6c03c509754bc11bcd4359049c7b35",
+      "version": "v1.13.4",
+      "digest": "sha256:e9901380796aa0fe8fe73eaee0a1aa0819f2e146760ecfa8d3ef1424555a40d1",
+      "upstream": "quay.io/piraeusdatastore/piraeus-csi@sha256:e9901380796aa0fe8fe73eaee0a1aa0819f2e146760ecfa8d3ef1424555a40d1",
+      "mirror": "ghcr.io/lunarhue/mirror/piraeusdatastore/piraeus-csi@sha256:e9901380796aa0fe8fe73eaee0a1aa0819f2e146760ecfa8d3ef1424555a40d1",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -75,10 +75,10 @@
     {
       "domain": "piraeus",
       "name": "piraeus-csi-nfs-server",
-      "version": "v1.13.2",
-      "digest": "sha256:cbd7cd57b487c258b8032ee8f0ef0faeb1e1a349b18a9767d54458e7a0d47887",
-      "upstream": "quay.io/piraeusdatastore/piraeus-csi-nfs-server@sha256:cbd7cd57b487c258b8032ee8f0ef0faeb1e1a349b18a9767d54458e7a0d47887",
-      "mirror": "ghcr.io/lunarhue/mirror/piraeusdatastore/piraeus-csi-nfs-server@sha256:cbd7cd57b487c258b8032ee8f0ef0faeb1e1a349b18a9767d54458e7a0d47887",
+      "version": "v1.13.4",
+      "digest": "sha256:13053d0ff410ff7d99ab85e9f1999f47118748b580fc3a8c120b3d18fc9779c9",
+      "upstream": "quay.io/piraeusdatastore/piraeus-csi-nfs-server@sha256:13053d0ff410ff7d99ab85e9f1999f47118748b580fc3a8c120b3d18fc9779c9",
+      "mirror": "ghcr.io/lunarhue/mirror/piraeusdatastore/piraeus-csi-nfs-server@sha256:13053d0ff410ff7d99ab85e9f1999f47118748b580fc3a8c120b3d18fc9779c9",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -132,10 +132,10 @@
     {
       "domain": "stream",
       "name": "garage",
-      "version": "v2.5.0",
-      "digest": "sha256:677e5b758e4425a325b811c425c026bf35a4bf42f7ddbaa773de3f4fd779a5a5",
-      "upstream": "docker.io/dxflrs/garage@sha256:677e5b758e4425a325b811c425c026bf35a4bf42f7ddbaa773de3f4fd779a5a5",
-      "mirror": "ghcr.io/lunarhue/mirror/dockerhub/dxflrs/garage@sha256:677e5b758e4425a325b811c425c026bf35a4bf42f7ddbaa773de3f4fd779a5a5",
+      "version": "v2.6.0",
+      "digest": "sha256:4b5a318fc9fe2fbec5d3af590eeafe05d83492e6411266fa0b9e215c20264013",
+      "upstream": "docker.io/dxflrs/garage@sha256:4b5a318fc9fe2fbec5d3af590eeafe05d83492e6411266fa0b9e215c20264013",
+      "mirror": "ghcr.io/lunarhue/mirror/dockerhub/dxflrs/garage@sha256:4b5a318fc9fe2fbec5d3af590eeafe05d83492e6411266fa0b9e215c20264013",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -143,17 +143,17 @@
       "license": "AGPL-3.0-only",
       "source": {
         "repo": "https://git.deuxfleurs.fr/Deuxfleurs/garage",
-        "commit": "586726edb0170bb46f604e84fba09e5659610649",
-        "artifact": "ghcr.io/lunarhue/mirror/dockerhub/dxflrs/garage-src:v2.5.0-586726edb017"
+        "commit": "9a4a1a2bdb0641f859f4458ff1e19f00a378e25c",
+        "artifact": "ghcr.io/lunarhue/mirror/dockerhub/dxflrs/garage-src:v2.6.0-9a4a1a2bdb06"
       }
     },
     {
       "domain": "stream",
       "name": "moonlight-web-stream",
-      "version": "v3.0.2",
-      "digest": "sha256:773cc954a2eb0129dbb98dece5dfc62e39cc064db5419e3e967f612a74fe4756",
-      "upstream": "docker.io/mrcreativ3001/moonlight-web-stream@sha256:773cc954a2eb0129dbb98dece5dfc62e39cc064db5419e3e967f612a74fe4756",
-      "mirror": "ghcr.io/lunarhue/mirror/dockerhub/mrcreativ3001/moonlight-web-stream@sha256:773cc954a2eb0129dbb98dece5dfc62e39cc064db5419e3e967f612a74fe4756",
+      "version": "v3.1.0",
+      "digest": "sha256:b68f8c2810ce90c0c05015b87e8ff3e1643acebf5d23a527a525ed1c83becdb7",
+      "upstream": "docker.io/mrcreativ3001/moonlight-web-stream@sha256:b68f8c2810ce90c0c05015b87e8ff3e1643acebf5d23a527a525ed1c83becdb7",
+      "mirror": "ghcr.io/lunarhue/mirror/dockerhub/mrcreativ3001/moonlight-web-stream@sha256:b68f8c2810ce90c0c05015b87e8ff3e1643acebf5d23a527a525ed1c83becdb7",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -161,17 +161,17 @@
       "license": "GPL-3.0-or-later",
       "source": {
         "repo": "https://github.com/MrCreativ3001/moonlight-web-stream",
-        "commit": "cb3de8864b12b43f7904967e64c24392a7fc44f2",
-        "artifact": "ghcr.io/lunarhue/mirror/dockerhub/mrcreativ3001/moonlight-web-stream-src:v3.0.2-cb3de8864b12"
+        "commit": "a3c4e21b3b90d97890137d27f44be3b49c52e33b",
+        "artifact": "ghcr.io/lunarhue/mirror/dockerhub/mrcreativ3001/moonlight-web-stream-src:v3.1.0-a3c4e21b3b90"
       }
     },
     {
       "domain": "vms",
       "name": "cdi-apiserver",
-      "version": "v1.66.0",
-      "digest": "sha256:b91ab8a39fac74f9035c9ebbe2da6f8499073215180b5fc47c924a5c14e57d37",
-      "upstream": "quay.io/kubevirt/cdi-apiserver@sha256:b91ab8a39fac74f9035c9ebbe2da6f8499073215180b5fc47c924a5c14e57d37",
-      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/cdi-apiserver@sha256:b91ab8a39fac74f9035c9ebbe2da6f8499073215180b5fc47c924a5c14e57d37",
+      "version": "v1.67.0",
+      "digest": "sha256:0f9c2a22bbcc3695b30d9d03db0fa4453a401998fe834f779e87a1419fa1dcef",
+      "upstream": "quay.io/kubevirt/cdi-apiserver@sha256:0f9c2a22bbcc3695b30d9d03db0fa4453a401998fe834f779e87a1419fa1dcef",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/cdi-apiserver@sha256:0f9c2a22bbcc3695b30d9d03db0fa4453a401998fe834f779e87a1419fa1dcef",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -181,10 +181,10 @@
     {
       "domain": "vms",
       "name": "cdi-cloner",
-      "version": "v1.66.0",
-      "digest": "sha256:f827669046899a22e2c22d284b4e2d2be7c4fe84718a79446bb3b5376a01a963",
-      "upstream": "quay.io/kubevirt/cdi-cloner@sha256:f827669046899a22e2c22d284b4e2d2be7c4fe84718a79446bb3b5376a01a963",
-      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/cdi-cloner@sha256:f827669046899a22e2c22d284b4e2d2be7c4fe84718a79446bb3b5376a01a963",
+      "version": "v1.67.0",
+      "digest": "sha256:9ead98936dcc5c63dccb8715bedd4fdcbe20f5b49c389dbeffc4777446713724",
+      "upstream": "quay.io/kubevirt/cdi-cloner@sha256:9ead98936dcc5c63dccb8715bedd4fdcbe20f5b49c389dbeffc4777446713724",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/cdi-cloner@sha256:9ead98936dcc5c63dccb8715bedd4fdcbe20f5b49c389dbeffc4777446713724",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -194,10 +194,10 @@
     {
       "domain": "vms",
       "name": "cdi-controller",
-      "version": "v1.66.0",
-      "digest": "sha256:6541d5b148731bd895bf7b3c1702745a91e5d28d7f84d9a24bf12cf9ddf73e97",
-      "upstream": "quay.io/kubevirt/cdi-controller@sha256:6541d5b148731bd895bf7b3c1702745a91e5d28d7f84d9a24bf12cf9ddf73e97",
-      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/cdi-controller@sha256:6541d5b148731bd895bf7b3c1702745a91e5d28d7f84d9a24bf12cf9ddf73e97",
+      "version": "v1.67.0",
+      "digest": "sha256:24f52839a0eac48162dac2eda0d217f0cd2e6a23217cab400eb3e29f25c6c4f1",
+      "upstream": "quay.io/kubevirt/cdi-controller@sha256:24f52839a0eac48162dac2eda0d217f0cd2e6a23217cab400eb3e29f25c6c4f1",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/cdi-controller@sha256:24f52839a0eac48162dac2eda0d217f0cd2e6a23217cab400eb3e29f25c6c4f1",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -207,10 +207,10 @@
     {
       "domain": "vms",
       "name": "cdi-importer",
-      "version": "v1.66.0",
-      "digest": "sha256:a8bcb878c82012e1a2dd1bbeda473e00a68a2ad2aa510ea86ec45c7bc53e0564",
-      "upstream": "quay.io/kubevirt/cdi-importer@sha256:a8bcb878c82012e1a2dd1bbeda473e00a68a2ad2aa510ea86ec45c7bc53e0564",
-      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/cdi-importer@sha256:a8bcb878c82012e1a2dd1bbeda473e00a68a2ad2aa510ea86ec45c7bc53e0564",
+      "version": "v1.67.0",
+      "digest": "sha256:9d49a41d918702dc43b407d48a8f4b9ee3c1c1f7c26912b8985c44e6685df162",
+      "upstream": "quay.io/kubevirt/cdi-importer@sha256:9d49a41d918702dc43b407d48a8f4b9ee3c1c1f7c26912b8985c44e6685df162",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/cdi-importer@sha256:9d49a41d918702dc43b407d48a8f4b9ee3c1c1f7c26912b8985c44e6685df162",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -220,10 +220,10 @@
     {
       "domain": "vms",
       "name": "cdi-operator",
-      "version": "v1.66.0",
-      "digest": "sha256:45964f62a027e09463c8dd48a2cbaf063c0afe771edb18e505f4461d0915984c",
-      "upstream": "quay.io/kubevirt/cdi-operator@sha256:45964f62a027e09463c8dd48a2cbaf063c0afe771edb18e505f4461d0915984c",
-      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/cdi-operator@sha256:45964f62a027e09463c8dd48a2cbaf063c0afe771edb18e505f4461d0915984c",
+      "version": "v1.67.0",
+      "digest": "sha256:9341a4f3651429063b1206821bc94f86335f424a7fa228c26d2f59d0b1245f94",
+      "upstream": "quay.io/kubevirt/cdi-operator@sha256:9341a4f3651429063b1206821bc94f86335f424a7fa228c26d2f59d0b1245f94",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/cdi-operator@sha256:9341a4f3651429063b1206821bc94f86335f424a7fa228c26d2f59d0b1245f94",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -233,10 +233,10 @@
     {
       "domain": "vms",
       "name": "cdi-uploadproxy",
-      "version": "v1.66.0",
-      "digest": "sha256:e7a56580955dee3f35133365630ac45009428101f3de003e227bfdf61d32d9b0",
-      "upstream": "quay.io/kubevirt/cdi-uploadproxy@sha256:e7a56580955dee3f35133365630ac45009428101f3de003e227bfdf61d32d9b0",
-      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/cdi-uploadproxy@sha256:e7a56580955dee3f35133365630ac45009428101f3de003e227bfdf61d32d9b0",
+      "version": "v1.67.0",
+      "digest": "sha256:52083d07b06c06d4bbf9560092ddbd957bea9d59d826f54d10d63492b2716bb3",
+      "upstream": "quay.io/kubevirt/cdi-uploadproxy@sha256:52083d07b06c06d4bbf9560092ddbd957bea9d59d826f54d10d63492b2716bb3",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/cdi-uploadproxy@sha256:52083d07b06c06d4bbf9560092ddbd957bea9d59d826f54d10d63492b2716bb3",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -246,10 +246,10 @@
     {
       "domain": "vms",
       "name": "cdi-uploadserver",
-      "version": "v1.66.0",
-      "digest": "sha256:3b425f6f2fa85a24c048f4681ad17a5b3cc083f3674df7b918087d2e0816ac1b",
-      "upstream": "quay.io/kubevirt/cdi-uploadserver@sha256:3b425f6f2fa85a24c048f4681ad17a5b3cc083f3674df7b918087d2e0816ac1b",
-      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/cdi-uploadserver@sha256:3b425f6f2fa85a24c048f4681ad17a5b3cc083f3674df7b918087d2e0816ac1b",
+      "version": "v1.67.0",
+      "digest": "sha256:a135ca51c919583233615e7b602d1ad377215719508c1e24fadd3e9859ddaed6",
+      "upstream": "quay.io/kubevirt/cdi-uploadserver@sha256:a135ca51c919583233615e7b602d1ad377215719508c1e24fadd3e9859ddaed6",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/cdi-uploadserver@sha256:a135ca51c919583233615e7b602d1ad377215719508c1e24fadd3e9859ddaed6",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -259,10 +259,10 @@
     {
       "domain": "vms",
       "name": "libguestfs-tools",
-      "version": "v1.9.0",
-      "digest": "sha256:0ff18ccee820d776688188df0390461238d0795ced60555016324cc5d7657b7d",
-      "upstream": "quay.io/kubevirt/libguestfs-tools@sha256:0ff18ccee820d776688188df0390461238d0795ced60555016324cc5d7657b7d",
-      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/libguestfs-tools@sha256:0ff18ccee820d776688188df0390461238d0795ced60555016324cc5d7657b7d",
+      "version": "v1.10.0",
+      "digest": "sha256:5bf4732489e420a0a82e689e5ee7a81f55b432b1073279bef9618211ff5a4842",
+      "upstream": "quay.io/kubevirt/libguestfs-tools@sha256:5bf4732489e420a0a82e689e5ee7a81f55b432b1073279bef9618211ff5a4842",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/libguestfs-tools@sha256:5bf4732489e420a0a82e689e5ee7a81f55b432b1073279bef9618211ff5a4842",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -272,10 +272,10 @@
     {
       "domain": "vms",
       "name": "pr-helper",
-      "version": "v1.9.0",
-      "digest": "sha256:4218ea0f78481d27f5876e88c080c867dc49e21761928dc0ee1603f281e6d9e7",
-      "upstream": "quay.io/kubevirt/pr-helper@sha256:4218ea0f78481d27f5876e88c080c867dc49e21761928dc0ee1603f281e6d9e7",
-      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/pr-helper@sha256:4218ea0f78481d27f5876e88c080c867dc49e21761928dc0ee1603f281e6d9e7",
+      "version": "v1.10.0",
+      "digest": "sha256:9861e7a072f33c68a53d020a071f4dc62e0e4373f7b380c710942e97e60cb833",
+      "upstream": "quay.io/kubevirt/pr-helper@sha256:9861e7a072f33c68a53d020a071f4dc62e0e4373f7b380c710942e97e60cb833",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/pr-helper@sha256:9861e7a072f33c68a53d020a071f4dc62e0e4373f7b380c710942e97e60cb833",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -285,10 +285,10 @@
     {
       "domain": "vms",
       "name": "sidecar-shim",
-      "version": "v1.9.0",
-      "digest": "sha256:8eb25c016c09366ea4b2bbd524dfbb4872184a9aea67cc34c60ff78a11cb2661",
-      "upstream": "quay.io/kubevirt/sidecar-shim@sha256:8eb25c016c09366ea4b2bbd524dfbb4872184a9aea67cc34c60ff78a11cb2661",
-      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/sidecar-shim@sha256:8eb25c016c09366ea4b2bbd524dfbb4872184a9aea67cc34c60ff78a11cb2661",
+      "version": "v1.10.0",
+      "digest": "sha256:93d211a7de2a1e47a45da63ec8ea93ef8e84ae2fb6bf2de07f310e7093fa6891",
+      "upstream": "quay.io/kubevirt/sidecar-shim@sha256:93d211a7de2a1e47a45da63ec8ea93ef8e84ae2fb6bf2de07f310e7093fa6891",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/sidecar-shim@sha256:93d211a7de2a1e47a45da63ec8ea93ef8e84ae2fb6bf2de07f310e7093fa6891",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -298,10 +298,10 @@
     {
       "domain": "vms",
       "name": "virt-api",
-      "version": "v1.9.0",
-      "digest": "sha256:42341b1d52699f4bb87f3996151bafe2e3fe065e9146cc64a15959ddf7bf2c69",
-      "upstream": "quay.io/kubevirt/virt-api@sha256:42341b1d52699f4bb87f3996151bafe2e3fe065e9146cc64a15959ddf7bf2c69",
-      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virt-api@sha256:42341b1d52699f4bb87f3996151bafe2e3fe065e9146cc64a15959ddf7bf2c69",
+      "version": "v1.10.0",
+      "digest": "sha256:876171a8625f7f20c337aba14d4ee4275923d612674c776fa25db5bf75901d5b",
+      "upstream": "quay.io/kubevirt/virt-api@sha256:876171a8625f7f20c337aba14d4ee4275923d612674c776fa25db5bf75901d5b",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virt-api@sha256:876171a8625f7f20c337aba14d4ee4275923d612674c776fa25db5bf75901d5b",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -311,10 +311,10 @@
     {
       "domain": "vms",
       "name": "virt-controller",
-      "version": "v1.9.0",
-      "digest": "sha256:7c6034ab39b97c0bb2b31bab2aaf576b616a3d6e59777002d63e2f2bf51e73c2",
-      "upstream": "quay.io/kubevirt/virt-controller@sha256:7c6034ab39b97c0bb2b31bab2aaf576b616a3d6e59777002d63e2f2bf51e73c2",
-      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virt-controller@sha256:7c6034ab39b97c0bb2b31bab2aaf576b616a3d6e59777002d63e2f2bf51e73c2",
+      "version": "v1.10.0",
+      "digest": "sha256:a3e588b9b88662153c29bc0c32f429b871880ff2a1aef6c01d83e69fc3d584ab",
+      "upstream": "quay.io/kubevirt/virt-controller@sha256:a3e588b9b88662153c29bc0c32f429b871880ff2a1aef6c01d83e69fc3d584ab",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virt-controller@sha256:a3e588b9b88662153c29bc0c32f429b871880ff2a1aef6c01d83e69fc3d584ab",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -324,10 +324,10 @@
     {
       "domain": "vms",
       "name": "virt-exportproxy",
-      "version": "v1.9.0",
-      "digest": "sha256:042443b8f58246623e440af59cd34c0627f843b6094c41794d16c98c8d0049ea",
-      "upstream": "quay.io/kubevirt/virt-exportproxy@sha256:042443b8f58246623e440af59cd34c0627f843b6094c41794d16c98c8d0049ea",
-      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virt-exportproxy@sha256:042443b8f58246623e440af59cd34c0627f843b6094c41794d16c98c8d0049ea",
+      "version": "v1.10.0",
+      "digest": "sha256:ae0b9039f376cbb90445f20877a1a449b9dc5ffa7deeed3184a22e671e9c7fb2",
+      "upstream": "quay.io/kubevirt/virt-exportproxy@sha256:ae0b9039f376cbb90445f20877a1a449b9dc5ffa7deeed3184a22e671e9c7fb2",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virt-exportproxy@sha256:ae0b9039f376cbb90445f20877a1a449b9dc5ffa7deeed3184a22e671e9c7fb2",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -337,10 +337,10 @@
     {
       "domain": "vms",
       "name": "virt-exportserver",
-      "version": "v1.9.0",
-      "digest": "sha256:bf805f79151d689431f3e461ad77355acd04b16fe5bde88b00be772ae1edd06c",
-      "upstream": "quay.io/kubevirt/virt-exportserver@sha256:bf805f79151d689431f3e461ad77355acd04b16fe5bde88b00be772ae1edd06c",
-      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virt-exportserver@sha256:bf805f79151d689431f3e461ad77355acd04b16fe5bde88b00be772ae1edd06c",
+      "version": "v1.10.0",
+      "digest": "sha256:394de63c4abc2c1ad894e6c9dce4685918aa0e7f1575242b2727750a9a395a6a",
+      "upstream": "quay.io/kubevirt/virt-exportserver@sha256:394de63c4abc2c1ad894e6c9dce4685918aa0e7f1575242b2727750a9a395a6a",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virt-exportserver@sha256:394de63c4abc2c1ad894e6c9dce4685918aa0e7f1575242b2727750a9a395a6a",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -350,10 +350,10 @@
     {
       "domain": "vms",
       "name": "virt-handler",
-      "version": "v1.9.0",
-      "digest": "sha256:df9f2069924a28ba76f47e7f4fbd9a0be3aa13cfa004a59e7a708bbff2a90424",
-      "upstream": "quay.io/kubevirt/virt-handler@sha256:df9f2069924a28ba76f47e7f4fbd9a0be3aa13cfa004a59e7a708bbff2a90424",
-      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virt-handler@sha256:df9f2069924a28ba76f47e7f4fbd9a0be3aa13cfa004a59e7a708bbff2a90424",
+      "version": "v1.10.0",
+      "digest": "sha256:1cc169b352ea09ad25824f633b955b2692a5a284c15e9689bf393992b1c6d199",
+      "upstream": "quay.io/kubevirt/virt-handler@sha256:1cc169b352ea09ad25824f633b955b2692a5a284c15e9689bf393992b1c6d199",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virt-handler@sha256:1cc169b352ea09ad25824f633b955b2692a5a284c15e9689bf393992b1c6d199",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -363,10 +363,10 @@
     {
       "domain": "vms",
       "name": "virt-launcher",
-      "version": "v1.9.0",
-      "digest": "sha256:f23102ca00bf12f7962021adfdfdad63c873b01a03001a6d20d5813950254b9c",
-      "upstream": "quay.io/kubevirt/virt-launcher@sha256:f23102ca00bf12f7962021adfdfdad63c873b01a03001a6d20d5813950254b9c",
-      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virt-launcher@sha256:f23102ca00bf12f7962021adfdfdad63c873b01a03001a6d20d5813950254b9c",
+      "version": "v1.10.0",
+      "digest": "sha256:e8ac130526a7ca76c93127cbe005e0c9d155361dfe3a16eaf8d3bb6fc8d659d1",
+      "upstream": "quay.io/kubevirt/virt-launcher@sha256:e8ac130526a7ca76c93127cbe005e0c9d155361dfe3a16eaf8d3bb6fc8d659d1",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virt-launcher@sha256:e8ac130526a7ca76c93127cbe005e0c9d155361dfe3a16eaf8d3bb6fc8d659d1",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -376,10 +376,10 @@
     {
       "domain": "vms",
       "name": "virt-operator",
-      "version": "v1.9.0",
-      "digest": "sha256:d08b5b5ad1c0d694fad13279e44b44b6fad961aa7508acd53b87ce6ef468cbae",
-      "upstream": "quay.io/kubevirt/virt-operator@sha256:d08b5b5ad1c0d694fad13279e44b44b6fad961aa7508acd53b87ce6ef468cbae",
-      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virt-operator@sha256:d08b5b5ad1c0d694fad13279e44b44b6fad961aa7508acd53b87ce6ef468cbae",
+      "version": "v1.10.0",
+      "digest": "sha256:37c1287ad094eed25c4c6cc78744c06dd9bf340f7301eb0d26bdf3c4c230b738",
+      "upstream": "quay.io/kubevirt/virt-operator@sha256:37c1287ad094eed25c4c6cc78744c06dd9bf340f7301eb0d26bdf3c4c230b738",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virt-operator@sha256:37c1287ad094eed25c4c6cc78744c06dd9bf340f7301eb0d26bdf3c4c230b738",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -389,10 +389,10 @@
     {
       "domain": "vms",
       "name": "virt-synchronization-controller",
-      "version": "v1.9.0",
-      "digest": "sha256:6163d1108317d2abc4fef3213b4a00acfc8e066625d22882671fcb032859e062",
-      "upstream": "quay.io/kubevirt/virt-synchronization-controller@sha256:6163d1108317d2abc4fef3213b4a00acfc8e066625d22882671fcb032859e062",
-      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virt-synchronization-controller@sha256:6163d1108317d2abc4fef3213b4a00acfc8e066625d22882671fcb032859e062",
+      "version": "v1.10.0",
+      "digest": "sha256:db90aa35f2e056c1a39b7da7e42562dfa56e0661d3d131cf45460f9d32c33ed9",
+      "upstream": "quay.io/kubevirt/virt-synchronization-controller@sha256:db90aa35f2e056c1a39b7da7e42562dfa56e0661d3d131cf45460f9d32c33ed9",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virt-synchronization-controller@sha256:db90aa35f2e056c1a39b7da7e42562dfa56e0661d3d131cf45460f9d32c33ed9",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -402,10 +402,10 @@
     {
       "domain": "vms",
       "name": "virt-template-apiserver",
-      "version": "v0.2.2",
-      "digest": "sha256:af326822d8907ce3c96a6458444f5af0f1e3f912215710eae3fa562c92a3470e",
-      "upstream": "quay.io/kubevirt/virt-template-apiserver@sha256:af326822d8907ce3c96a6458444f5af0f1e3f912215710eae3fa562c92a3470e",
-      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virt-template-apiserver@sha256:af326822d8907ce3c96a6458444f5af0f1e3f912215710eae3fa562c92a3470e",
+      "version": "v0.3.1",
+      "digest": "sha256:07b8e687626892e457fcc94b87c5902491111dc0a404f93e49a8470683904a13",
+      "upstream": "quay.io/kubevirt/virt-template-apiserver@sha256:07b8e687626892e457fcc94b87c5902491111dc0a404f93e49a8470683904a13",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virt-template-apiserver@sha256:07b8e687626892e457fcc94b87c5902491111dc0a404f93e49a8470683904a13",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -415,10 +415,10 @@
     {
       "domain": "vms",
       "name": "virt-template-controller",
-      "version": "v0.2.2",
-      "digest": "sha256:2cd0770ce24b40d742bd6bac438c55c886352366c90e8165c11b715b7cfd94c7",
-      "upstream": "quay.io/kubevirt/virt-template-controller@sha256:2cd0770ce24b40d742bd6bac438c55c886352366c90e8165c11b715b7cfd94c7",
-      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virt-template-controller@sha256:2cd0770ce24b40d742bd6bac438c55c886352366c90e8165c11b715b7cfd94c7",
+      "version": "v0.3.1",
+      "digest": "sha256:bc4133849491c5f162ff957100df17009b9cb3543cb92e0b355207525f12dd29",
+      "upstream": "quay.io/kubevirt/virt-template-controller@sha256:bc4133849491c5f162ff957100df17009b9cb3543cb92e0b355207525f12dd29",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virt-template-controller@sha256:bc4133849491c5f162ff957100df17009b9cb3543cb92e0b355207525f12dd29",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -428,10 +428,10 @@
     {
       "domain": "vms",
       "name": "virtio-container-disk",
-      "version": "v1.9.0",
-      "digest": "sha256:6b823946eb7493347a93d6daa16b4101a68e16a0ee1766e01ac3adf82e4b5838",
-      "upstream": "quay.io/kubevirt/virtio-container-disk@sha256:6b823946eb7493347a93d6daa16b4101a68e16a0ee1766e01ac3adf82e4b5838",
-      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virtio-container-disk@sha256:6b823946eb7493347a93d6daa16b4101a68e16a0ee1766e01ac3adf82e4b5838",
+      "version": "v1.10.0",
+      "digest": "sha256:5a5ba4aca319c670c803c47475a1350bdea7db7613f0602cf3cfd58fe3e53870",
+      "upstream": "quay.io/kubevirt/virtio-container-disk@sha256:5a5ba4aca319c670c803c47475a1350bdea7db7613f0602cf3cfd58fe3e53870",
+      "mirror": "ghcr.io/lunarhue/mirror/kubevirt/virtio-container-disk@sha256:5a5ba4aca319c670c803c47475a1350bdea7db7613f0602cf3cfd58fe3e53870",
       "platforms": [
         "linux/amd64",
         "linux/arm64"

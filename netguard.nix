@@ -5,8 +5,8 @@
 # it), which is the layout modules/vmnet.nix reads from
 # flock.vms.networks.netguardPackage. The hash is the NAR hash of that tree.
 let
-  version = "0.0.3575";
-  url = "https://github.com/lunarhue/metallic-flock-release/releases/download/v0.0.3575/netguard-linux-amd64.nar";
+  version = "0.0.3579";
+  url = "https://github.com/lunarhue/metallic-flock-release/releases/download/v0.0.3579/netguard-linux-amd64.nar";
 in
 derivation {
   name = "netguard-${version}";
@@ -19,7 +19,7 @@ derivation {
   executable = false;
   outputHashMode = "recursive";
   outputHashAlgo = "sha256";
-  outputHash = "sha256-F2EQ8J+EIaQFT3K+JF2E6bVTT2poYL5jQ68ep6JJXNs=";
+  outputHash = "sha256-ZzEOo7vftX3lZckOPbhMqd1di49U/uCf+yvkrpXO8Cw=";
   preferLocalBuild = true;
   impureEnvVars = [ "http_proxy" "https_proxy" "ftp_proxy" "all_proxy" "no_proxy" ];
 }
