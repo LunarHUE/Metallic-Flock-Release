@@ -39,7 +39,12 @@
         "linux/amd64",
         "linux/arm64"
       ],
-      "license": "GPL-2.0-only"
+      "license": "GPL-2.0-only",
+      "source": {
+        "repo": "https://github.com/oracle/ktls-utils",
+        "commit": "d0b4de1ba000fe6baf739e85f17bca33b821a16f",
+        "artifact": "ghcr.io/lunarhue/mirror/piraeusdatastore/ktls-utils-src:v1.5.0-d0b4de1ba000"
+      }
     },
     {
       "domain": "piraeus",
@@ -117,7 +122,12 @@
         "linux/amd64",
         "linux/arm64"
       ],
-      "license": "GPL-3.0-only"
+      "license": "GPL-3.0-only",
+      "source": {
+        "repo": "https://github.com/LINBIT/linstor-server",
+        "commit": "75d5fa72d504ccfe55c421ccccda9505af8371f8",
+        "artifact": "ghcr.io/lunarhue/mirror/piraeusdatastore/piraeus-server-src:v1.35.3-75d5fa72d504"
+      }
     },
     {
       "domain": "stream",
@@ -130,7 +140,12 @@
         "linux/amd64",
         "linux/arm64"
       ],
-      "license": "AGPL-3.0-only"
+      "license": "AGPL-3.0-only",
+      "source": {
+        "repo": "https://git.deuxfleurs.fr/Deuxfleurs/garage",
+        "commit": "586726edb0170bb46f604e84fba09e5659610649",
+        "artifact": "ghcr.io/lunarhue/mirror/dockerhub/dxflrs/garage-src:v2.5.0-586726edb017"
+      }
     },
     {
       "domain": "stream",
