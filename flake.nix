@@ -30,6 +30,9 @@
         metallic-flock = import ./package.nix;
         # The lab-network binaries (flock.vms.networks), its own NAR.
         netguard = import ./netguard.nix;
+        # The netguard DaemonSet image archive k3s imports, its own NAR.
+        # The name matches this monorepo's packages.netguard-image.
+        netguard-image = import ./netguard-image.nix;
         # The controller's web app and docs site, each its own NAR.
         # The names match this monorepo's packages.web and
         # packages.docs-controller.

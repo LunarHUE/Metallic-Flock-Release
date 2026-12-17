@@ -104,10 +104,16 @@ in {
     {
       environment.etc."metallic/flake-template".source = cfg.flakeTemplatePackage;
     }
-    # netguard of this release, for the lab network module. Live installers
-    # have no template modules, and a cluster repo may predate the option.
+    # netguard and its prebuilt image of this release, for the lab network
+    # module. Live installers have no template modules, and a cluster repo
+    # may predate either option.
+    # `//` is shallow, so both settings share one flock.vms.networks set.
     (lib.mkIf cfg.enable (lib.optionalAttrs (lib.hasAttrByPath [ "flock" "vms" "networks" "netguardPackage" ] options) {
-    flock.vms.networks.netguardPackage = lib.mkDefault self.packages.${pkgs.stdenv.hostPlatform.system}.netguard;
+    flock.vms.networks = {
+      netguardPackage = lib.mkDefault self.packages.${pkgs.stdenv.hostPlatform.system}.netguard;
+    } // lib.optionalAttrs (lib.hasAttrByPath [ "flock" "vms" "networks" "netguardImagePackage" ] options) {
+      netguardImagePackage = lib.mkDefault self.packages.${pkgs.stdenv.hostPlatform.system}.netguard-image;
+    };
   } // {
     # `metallic-flock sso setup` shells out to tofu. The gate is the runtime
     # mode (docs/architecture.md), not k3s role or profile.
