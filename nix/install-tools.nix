@@ -9,7 +9,7 @@
 # One list for all three, with no per-surface subset, so the install-critical
 # PATH cannot drift between them.
 #
-# Core installer deps: git for the cluster repo, nix and nixos-install-tools
+# Core installer deps: gitMinimal for the cluster repo, nix and nixos-install-tools
 # for nixos-install/-enter/-generate-config, disko for partitioning, and the
 # base utilities nixos-install runs while populating /mnt.
 #
@@ -30,7 +30,7 @@
 # nixos-option, nixos-rebuild) are appended in system.nix, which keeps them off
 # the controller live ISO.
 pkgs: with pkgs; [
-  git
+  gitMinimal
   nix nixos-install-tools
   disko jq
   util-linux coreutils gnugrep gnused gawk findutils diffutils ethtool
