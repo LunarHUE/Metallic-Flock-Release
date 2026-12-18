@@ -12,8 +12,8 @@
 #
 # Only `url`: Nix's builtin:fetchurl reads no other URL attribute.
 let
-  version = "0.0.3612";
-  url = "https://abstract-s3.lunarhue.com/releases/download/v0.0.3612/multus-cni-image-linux-amd64.nar";
+  version = "0.0.5025-branch.dev-ui-cleanup-on-main-2026-12-17.50265682386";
+  url = "https://abstract-s3.lunarhue.com/releases/download/branch-dev-ui-cleanup-on-main-2026-12-17-50265682386/multus-cni-image-linux-amd64.nar";
 in
 derivation {
   name = "oci-image-multus-cni.tar.gz";

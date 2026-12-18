@@ -6,8 +6,8 @@
 # bundle-manifest.json, with no store references. The hash is the NAR hash of
 # that tree.
 let
-  version = "0.0.3612";
-  url = "https://abstract-s3.lunarhue.com/releases/download/v0.0.3612/metallic-flock-flake-template.nar";
+  version = "0.0.5025-branch.dev-ui-cleanup-on-main-2026-12-17.50265682386";
+  url = "https://abstract-s3.lunarhue.com/releases/download/branch-dev-ui-cleanup-on-main-2026-12-17-50265682386/metallic-flock-flake-template.nar";
 in
 derivation {
   name = "metallic-flock-flake-template-${version}";

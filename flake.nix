@@ -46,6 +46,9 @@
         # target beside it, its own NAR. The name matches this
         # monorepo's packages.flake-template.
         flake-template = import ./flake-template.nix;
+        # The OpenTofu providers SSO setup installs offline, its own NAR.
+        # The name matches this monorepo's packages.tofu-provider-mirror.
+        tofu-provider-mirror = import ./tofu-provider-mirror.nix;
         default = self.packages.${system}.metallic-flock;
       };
       # The exact version, commit and series of this release, a plain

@@ -14,6 +14,15 @@ let
     if lib.versionAtLeast pkgs.opentofu.version "1.11" || unstablePkgs == null
     then pkgs.opentofu
     else unstablePkgs.opentofu;
+  # The SSO setup providers, read from the store so `tofu init` never reaches
+  # a registry. The metallic-flock unit and login shells both get the path.
+  # null when `self` is a release flake that does not export the mirror; SSO
+  # setup then downloads providers from the registry.
+  tofuProviderMirror = self.packages.${pkgs.stdenv.hostPlatform.system}.tofu-provider-mirror or null;
+  # The runtime mode gate, not k3s role or profile (docs/architecture.md).
+  tofuProviderMirrorEnv = lib.optionalAttrs (cfg.mode == "controller" && tofuProviderMirror != null) {
+    METALLIC_FLOCK_TOFU_PROVIDER_MIRROR = "${tofuProviderMirror}";
+  };
 
   # Shared with the transient reconcile unit, on the tmpfs RuntimeDirectory.
   sshAgentSocket = "/run/metallic-flock/ssh-agent.sock";
@@ -123,6 +132,12 @@ in {
     # mode (docs/architecture.md), not k3s role or profile.
     environment.systemPackages = [ cfg.package ]
       ++ lib.optional (cfg.mode == "controller") tofuPackage;
+    environment.variables = tofuProviderMirrorEnv;
+    # Preserve the mirror path across sudo so `sudo metallic-flock sso setup`
+    # stays offline without disabling sudo's env_reset.
+    security.sudo.extraConfig = lib.mkIf (cfg.mode == "controller" && tofuProviderMirror != null) ''
+      Defaults env_keep += "METALLIC_FLOCK_TOFU_PROVIDER_MIRROR"
+    '';
 
     networking.firewall = {
       # The dashboard's 80 and 443 gate on the runtime mode, not the profile:
@@ -247,7 +262,7 @@ in {
           ++ [ "fips140=${config.flock.security.fips or "off"}" ]);
       } // lib.optionalAttrs (cfg.releaseRef != "") {
         METALLIC_RELEASE_REF = cfg.releaseRef;
-      }
+      } // tofuProviderMirrorEnv
       # The settings below thread only when set: a node that sets none keeps a
       # byte-identical unit, so the upgrade that ships an option reloads. The
       # libs-go loader treats any env var as an override, so an empty one would
