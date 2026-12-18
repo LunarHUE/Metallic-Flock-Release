@@ -4,12 +4,15 @@
 # bin/netguard, bin/netguard-gate and bin/netguard-gateway (release.yml packs
 # it), which is the layout modules/vmnet.nix reads from
 # flock.vms.networks.netguardPackage. The hash is the NAR hash of that tree.
+#
+# The store name has no version, so a release whose netguard tree is
+# unchanged reuses the previous release's store path.
 let
-  version = "0.0.3618";
-  url = "https://abstract-s3.lunarhue.com/releases/download/v0.0.3618/netguard-linux-amd64.nar";
+  version = "0.0.3620";
+  url = "https://abstract-s3.lunarhue.com/releases/download/v0.0.3620/netguard-linux-amd64.nar";
 in
 derivation {
-  name = "netguard-${version}";
+  name = "netguard";
   pname = "netguard";
   inherit version url;
   urls = [ url ];
