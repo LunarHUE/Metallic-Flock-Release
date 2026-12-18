@@ -104,15 +104,19 @@ in {
     {
       environment.etc."metallic/flake-template".source = cfg.flakeTemplatePackage;
     }
-    # netguard and its prebuilt image of this release, for the lab network
+    # netguard and the prebuilt images of this release, for the lab network
     # module. Live installers have no template modules, and a cluster repo
-    # may predate either option.
+    # may predate any of these options.
     # `//` is shallow, so both settings share one flock.vms.networks set.
     (lib.mkIf cfg.enable (lib.optionalAttrs (lib.hasAttrByPath [ "flock" "vms" "networks" "netguardPackage" ] options) {
     flock.vms.networks = {
       netguardPackage = lib.mkDefault self.packages.${pkgs.stdenv.hostPlatform.system}.netguard;
     } // lib.optionalAttrs (lib.hasAttrByPath [ "flock" "vms" "networks" "netguardImagePackage" ] options) {
       netguardImagePackage = lib.mkDefault self.packages.${pkgs.stdenv.hostPlatform.system}.netguard-image;
+    } // lib.optionalAttrs (lib.hasAttrByPath [ "flock" "vms" "networks" "gatewayImagePackage" ] options) {
+      gatewayImagePackage = lib.mkDefault self.packages.${pkgs.stdenv.hostPlatform.system}.netguard-gateway-archive;
+    } // lib.optionalAttrs (lib.hasAttrByPath [ "flock" "vms" "networks" "multusImagePackage" ] options) {
+      multusImagePackage = lib.mkDefault self.packages.${pkgs.stdenv.hostPlatform.system}.multus-cni-archive;
     };
   } // {
     # `metallic-flock sso setup` shells out to tofu. The gate is the runtime

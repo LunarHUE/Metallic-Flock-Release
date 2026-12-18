@@ -478,7 +478,7 @@
     },
     {
       "component": "vmnet-multus",
-      "image": "ghcr.io/k8snetworkplumbingwg/multus-cni:v4.3.2"
+      "image": "ghcr.io/k8snetworkplumbingwg/multus-cni@sha256:5650fddaf5c1ef3ba573ee3dd7df136dee4db56d2da9e94c759f7d9143b9c9b1"
     }
   ]
 }

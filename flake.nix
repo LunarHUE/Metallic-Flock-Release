@@ -33,6 +33,10 @@
         # The netguard DaemonSet image archive k3s imports, its own NAR.
         # The name matches this monorepo's packages.netguard-image.
         netguard-image = import ./netguard-image.nix;
+        # The NAT gateway and Multus image archives k3s imports, each its own
+        # NAR. The names match this monorepo's packages.
+        netguard-gateway-archive = import ./netguard-gateway-archive.nix;
+        multus-cni-archive = import ./multus-cni-archive.nix;
         # The controller's web app and docs site, each its own NAR.
         # The names match this monorepo's packages.web and
         # packages.docs-controller.
