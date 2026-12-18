@@ -11,22 +11,22 @@
 #
 # Only `url`: Nix's builtin:fetchurl reads no other URL attribute.
 let
-  version = "0.0.3617";
-  url = "https://abstract-s3.lunarhue.com/releases/download/v0.0.3617/netguard-image-linux-amd64.nar";
+  version = "0.0.3618";
+  url = "https://abstract-s3.lunarhue.com/releases/download/v0.0.3618/netguard-image-linux-amd64.nar";
 in
 derivation {
   name = "docker-image-netguard.tar.gz";
   pname = "netguard-image";
   inherit version url;
   imageName = "metallic/netguard";
-  imageTag = "y0398ja7cjx7ldsygvqb6rwpnmignd3b";
+  imageTag = "2cqf78mk34msqd6w26dj02dl9lnws82d";
   system = "builtin";
   builder = "builtin:fetchurl";
   unpack = true;
   executable = false;
   outputHashMode = "recursive";
   outputHashAlgo = "sha256";
-  outputHash = "sha256-zZv9lwqYtrX/Z4Nug83E6VBEpjy1PVpEQcpjjxtElbg=";
+  outputHash = "sha256-msTdhBRV/OxFu1kA2pCApCu/tFzGk859lZA+cFVaJqU=";
   preferLocalBuild = true;
   impureEnvVars = [ "http_proxy" "https_proxy" "ftp_proxy" "all_proxy" "no_proxy" ];
 }
