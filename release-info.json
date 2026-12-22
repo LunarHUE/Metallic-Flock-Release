@@ -1,7 +1,7 @@
 {
   "format": 1,
   "kind": "metallic-flock-release-info",
-  "version": "0.0.3897",
-  "commit": "00f680b",
+  "version": "0.0.3894-branch.issue-4635-yield-waiting-operations.51167064043",
+  "commit": "d394253",
   "series": "0.0"
 }
