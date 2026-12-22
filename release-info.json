@@ -1,7 +1,7 @@
 {
   "format": 1,
   "kind": "metallic-flock-release-info",
-  "version": "0.0.3897",
-  "commit": "00f680b",
+  "version": "0.0.3871-branch.issue-4644-nas-csi-paths.51167072356",
+  "commit": "2261008",
   "series": "0.0"
 }
