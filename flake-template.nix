@@ -6,8 +6,8 @@
 # bundle-manifest.json, with no store references. The hash is the NAR hash of
 # that tree.
 let
-  version = "0.0.3840";
-  url = "https://abstract-s3.lunarhue.com/releases/download/v0.0.3840/metallic-flock-flake-template.nar";
+  version = "0.0.3842";
+  url = "https://abstract-s3.lunarhue.com/releases/download/v0.0.3842/metallic-flock-flake-template.nar";
 in
 derivation {
   name = "metallic-flock-flake-template-${version}";
@@ -20,7 +20,7 @@ derivation {
   executable = false;
   outputHashMode = "recursive";
   outputHashAlgo = "sha256";
-  outputHash = "sha256-IYWobhQ02JSzB0qnQtF4Kh6nAy9eZ9ozP0JxmkZIsZ8=";
+  outputHash = "sha256-YmxHKGhX+87JYkqbYOifhdacsKHhu/jeibxsXliDAC8=";
   preferLocalBuild = true;
   impureEnvVars = [ "http_proxy" "https_proxy" "ftp_proxy" "all_proxy" "no_proxy" ];
 }
