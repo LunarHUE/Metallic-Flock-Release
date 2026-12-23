@@ -5,8 +5,8 @@
 # web-manifest.json, documents/ and favicon.svg, with no store references. The
 # hash is the NAR hash of that tree.
 let
-  version = "0.0.4041";
-  url = "https://abstract-s3.lunarhue.com/releases/download/v0.0.4041/metallic-flock-web.nar";
+  version = "0.0.4043";
+  url = "https://abstract-s3.lunarhue.com/releases/download/v0.0.4043/metallic-flock-web.nar";
 in
 derivation {
   name = "metallic-flock-web-${version}";
