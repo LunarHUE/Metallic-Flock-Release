@@ -11,8 +11,8 @@
 #
 # Only `url`: Nix's builtin:fetchurl reads no other URL attribute.
 let
-  version = "0.0.4045";
-  url = "https://abstract-s3.lunarhue.com/releases/download/v0.0.4045/netguard-image-linux-amd64.nar";
+  version = "0.0.4046";
+  url = "https://abstract-s3.lunarhue.com/releases/download/v0.0.4046/netguard-image-linux-amd64.nar";
 in
 derivation {
   name = "docker-image-netguard.tar.gz";
