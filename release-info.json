@@ -1,7 +1,7 @@
 {
   "format": 1,
   "kind": "metallic-flock-release-info",
-  "version": "0.0.3974",
-  "commit": "c22e5f7",
+  "version": "0.0.3983-branch.fix-node-exporter-limits.51255003757",
+  "commit": "5b471cf",
   "series": "0.0"
 }
