@@ -12,8 +12,8 @@
 #
 # Only `url`: Nix's builtin:fetchurl reads no other URL attribute.
 let
-  version = "0.0.4166";
-  url = "https://abstract-s3.lunarhue.com/releases/download/v0.0.4166/netguard-gateway-image-linux-amd64.nar";
+  version = "0.0.5622-branch.dev-ui-test-release-2026-12-24.51541167432";
+  url = "https://abstract-s3.lunarhue.com/releases/download/branch-dev-ui-test-release-2026-12-24-51541167432/netguard-gateway-image-linux-amd64.nar";
 in
 derivation {
   name = "oci-image-netguard-gateway.tar.gz";
