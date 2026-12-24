@@ -5,8 +5,8 @@
 # web-manifest.json, documents/ and favicon.svg, with no store references. The
 # hash is the NAR hash of that tree.
 let
-  version = "0.0.4199";
-  url = "https://abstract-s3.lunarhue.com/releases/download/v0.0.4199/metallic-flock-web.nar";
+  version = "0.0.5636-branch.dev-ui-test-release-2026-12-24.51592374267";
+  url = "https://abstract-s3.lunarhue.com/releases/download/branch-dev-ui-test-release-2026-12-24-51592374267/metallic-flock-web.nar";
 in
 derivation {
   name = "metallic-flock-web-${version}";
@@ -19,7 +19,7 @@ derivation {
   executable = false;
   outputHashMode = "recursive";
   outputHashAlgo = "sha256";
-  outputHash = "sha256-07V9miTBGQFU1cfaKey774oQWlvuLjvAuIgmUjf0oQE=";
+  outputHash = "sha256-gQtQ9CP9WBFhe/8Y9U41KU27wWX/JtcZrHC/DDzz7bI=";
   preferLocalBuild = true;
   impureEnvVars = [ "http_proxy" "https_proxy" "ftp_proxy" "all_proxy" "no_proxy" ];
 }
