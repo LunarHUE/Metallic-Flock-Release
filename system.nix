@@ -233,7 +233,10 @@ in {
         procps iptables k3sPackage openssh nixos-option nixos-rebuild dmidecode
       ])
         # The SSO setup API execs tofu; the unit PATH is not the system profile.
-        ++ lib.optional (cfg.mode == "controller") tofuPackage;
+        ++ lib.optional (cfg.mode == "controller") tofuPackage
+        # The restore-settle boot step execs psql as postgres.
+        ++ lib.optional (cfg.mode == "controller" && config.services.postgresql.enable)
+          config.services.postgresql.package;
 
       environment = {
         # Not "${pkgs.path}", which copies nixpkgs into the store a second time.
