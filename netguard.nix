@@ -8,8 +8,8 @@
 # The store name has no version, so a release whose netguard tree is
 # unchanged reuses the previous release's store path.
 let
-  version = "0.0.4425";
-  url = "https://abstract-s3.lunarhue.com/releases/download/v0.0.4425/netguard-linux-amd64.nar";
+  version = "0.0.4455-branch.t3-vm-details-switch-2.51869537152";
+  url = "https://abstract-s3.lunarhue.com/releases/download/branch-t3-vm-details-switch-2-51869537152/netguard-linux-amd64.nar";
 in
 derivation {
   name = "netguard";

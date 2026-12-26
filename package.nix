@@ -6,8 +6,8 @@
 # builtin:fetchurl unpacks only in recursive hash mode, so the hash is the NAR
 # hash of that tree, not the sha256 of the raw binary asset.
 let
-  version = "0.0.4425";
-  url = "https://abstract-s3.lunarhue.com/releases/download/v0.0.4425/metallic-flock-linux-amd64.nar";
+  version = "0.0.4455-branch.t3-vm-details-switch-2.51869537152";
+  url = "https://abstract-s3.lunarhue.com/releases/download/branch-t3-vm-details-switch-2-51869537152/metallic-flock-linux-amd64.nar";
 in
 derivation {
   name = "metallic-flock-${version}";
@@ -20,7 +20,7 @@ derivation {
   executable = false;
   outputHashMode = "recursive";
   outputHashAlgo = "sha256";
-  outputHash = "sha256-2akPY7/AGnTU5bf3m29KMgGCAd2mU0OXA49cbdpIfM4=";
+  outputHash = "sha256-nZKfEz+JMP8iA26DHXJvTrzxQkmLwGC5SRAgB/NyMcM=";
   preferLocalBuild = true;
   impureEnvVars = [ "http_proxy" "https_proxy" "ftp_proxy" "all_proxy" "no_proxy" ];
 }
