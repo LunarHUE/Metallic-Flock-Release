@@ -12,8 +12,8 @@
 #
 # Only `url`: Nix's builtin:fetchurl reads no other URL attribute.
 let
-  version = "0.0.4440";
-  url = "https://abstract-s3.lunarhue.com/releases/download/v0.0.4440/tofu-provider-mirror-linux-amd64.nar";
+  version = "0.0.4442-branch.t3-vm-placement-switch.51903628468";
+  url = "https://abstract-s3.lunarhue.com/releases/download/branch-t3-vm-placement-switch-51903628468/tofu-provider-mirror-linux-amd64.nar";
 in
 derivation {
   name = "tofu-provider-mirror";
